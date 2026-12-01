@@ -1,0 +1,782 @@
+[
+{
+    "tipo": "titulo",
+    "contenido": "The RESTful Pokémon API",
+    "url": "https://pokeapi.co/"
+},
+{
+    "tipo": "titulo",
+    "contenido": "Try it now!",
+    "url": "https://pokeapi.co/"
+},
+{
+    "tipo": "titulo",
+    "contenido": "Documentation",
+    "url": "https://pokeapi.co/"
+},
+{
+    "tipo": "titulo",
+    "contenido": "Community",
+    "url": "https://pokeapi.co/"
+},
+{
+    "tipo": "titulo",
+    "contenido": "Resources",
+    "url": "https://pokeapi.co/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Skip to content",
+    "destino": "https://pokeapi.co/#_top"
+},
+{
+    "tipo": "enlace",
+    "texto": "PokéAPI",
+    "destino": "https://pokeapi.co/"
+},
+{
+    "tipo": "enlace",
+    "texto": "About",
+    "destino": "https://pokeapi.co/about/"
+},
+{
+    "tipo": "enlace",
+    "texto": "API v2",
+    "destino": "https://pokeapi.co/v2/"
+},
+{
+    "tipo": "enlace",
+    "texto": "GraphQL",
+    "destino": "https://pokeapi.co/graphql/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Sprites",
+    "destino": "https://pokeapi.co/sprites/"
+},
+{
+    "tipo": "enlace",
+    "texto": "GitHub",
+    "destino": "https://github.com/pokeapi/pokeapi"
+},
+{
+    "tipo": "enlace",
+    "texto": "Discord",
+    "destino": "https://discord.gg/BpjJcKK4TC"
+},
+{
+    "tipo": "enlace",
+    "texto": "About",
+    "destino": "https://pokeapi.co/about/"
+},
+{
+    "tipo": "enlace",
+    "texto": "V2",
+    "destino": "https://pokeapi.co/v2/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Overview",
+    "destino": "https://pokeapi.co/v2/openapi/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Overview",
+    "destino": "https://pokeapi.co/v2/openapi/operations/tags/berries/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List berries",
+    "destino": "https://pokeapi.co/v2/openapi/operations/berry_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get a berry",
+    "destino": "https://pokeapi.co/v2/openapi/operations/berry_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List berry firmness",
+    "destino": "https://pokeapi.co/v2/openapi/operations/berry_firmness_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get berry by firmness",
+    "destino": "https://pokeapi.co/v2/openapi/operations/berry_firmness_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List berry flavors",
+    "destino": "https://pokeapi.co/v2/openapi/operations/berry_flavor_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get berries by flavor",
+    "destino": "https://pokeapi.co/v2/openapi/operations/berry_flavor_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List contest types",
+    "destino": "https://pokeapi.co/v2/openapi/operations/contest_type_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get contest type",
+    "destino": "https://pokeapi.co/v2/openapi/operations/contest_type_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List contest effects",
+    "destino": "https://pokeapi.co/v2/openapi/operations/contest_effect_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get contest effect",
+    "destino": "https://pokeapi.co/v2/openapi/operations/contest_effect_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List super contest effects",
+    "destino": "https://pokeapi.co/v2/openapi/operations/super_contest_effect_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get super contest effect",
+    "destino": "https://pokeapi.co/v2/openapi/operations/super_contest_effect_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List encounter methods",
+    "destino": "https://pokeapi.co/v2/openapi/operations/encounter_method_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get encounter method",
+    "destino": "https://pokeapi.co/v2/openapi/operations/encounter_method_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List encounter conditions",
+    "destino": "https://pokeapi.co/v2/openapi/operations/encounter_condition_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get encounter condition",
+    "destino": "https://pokeapi.co/v2/openapi/operations/encounter_condition_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List encounter condition values",
+    "destino": "https://pokeapi.co/v2/openapi/operations/encounter_condition_value_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get encounter condition value",
+    "destino": "https://pokeapi.co/v2/openapi/operations/encounter_condition_value_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get pokemon encounter",
+    "destino": "https://pokeapi.co/v2/openapi/operations/pokemon_encounters_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Overview",
+    "destino": "https://pokeapi.co/v2/openapi/operations/tags/evolution/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List evolution chains",
+    "destino": "https://pokeapi.co/v2/openapi/operations/evolution_chain_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get evolution chain",
+    "destino": "https://pokeapi.co/v2/openapi/operations/evolution_chain_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List evolution triggers",
+    "destino": "https://pokeapi.co/v2/openapi/operations/evolution_trigger_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get evolution trigger",
+    "destino": "https://pokeapi.co/v2/openapi/operations/evolution_trigger_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List evolution variables",
+    "destino": "https://pokeapi.co/v2/openapi/operations/evolution_variable_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get evolution variable",
+    "destino": "https://pokeapi.co/v2/openapi/operations/evolution_variable_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Overview",
+    "destino": "https://pokeapi.co/v2/openapi/operations/tags/games/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List genrations",
+    "destino": "https://pokeapi.co/v2/openapi/operations/generation_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get genration",
+    "destino": "https://pokeapi.co/v2/openapi/operations/generation_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List pokedex",
+    "destino": "https://pokeapi.co/v2/openapi/operations/pokedex_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get pokedex",
+    "destino": "https://pokeapi.co/v2/openapi/operations/pokedex_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List versions",
+    "destino": "https://pokeapi.co/v2/openapi/operations/version_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get version",
+    "destino": "https://pokeapi.co/v2/openapi/operations/version_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List version groups",
+    "destino": "https://pokeapi.co/v2/openapi/operations/version_group_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get version group",
+    "destino": "https://pokeapi.co/v2/openapi/operations/version_group_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Overview",
+    "destino": "https://pokeapi.co/v2/openapi/operations/tags/items/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List items",
+    "destino": "https://pokeapi.co/v2/openapi/operations/item_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get item",
+    "destino": "https://pokeapi.co/v2/openapi/operations/item_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List item categories",
+    "destino": "https://pokeapi.co/v2/openapi/operations/item_category_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get item category",
+    "destino": "https://pokeapi.co/v2/openapi/operations/item_category_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List item attributes",
+    "destino": "https://pokeapi.co/v2/openapi/operations/item_attribute_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get item attribute",
+    "destino": "https://pokeapi.co/v2/openapi/operations/item_attribute_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List item fling effects",
+    "destino": "https://pokeapi.co/v2/openapi/operations/item_fling_effect_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get item fling effect",
+    "destino": "https://pokeapi.co/v2/openapi/operations/item_fling_effect_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List item pockets",
+    "destino": "https://pokeapi.co/v2/openapi/operations/item_pocket_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get item pocket",
+    "destino": "https://pokeapi.co/v2/openapi/operations/item_pocket_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List currencies",
+    "destino": "https://pokeapi.co/v2/openapi/operations/currency_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get currency",
+    "destino": "https://pokeapi.co/v2/openapi/operations/currency_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Overview",
+    "destino": "https://pokeapi.co/v2/openapi/operations/tags/location/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List locations",
+    "destino": "https://pokeapi.co/v2/openapi/operations/location_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get location",
+    "destino": "https://pokeapi.co/v2/openapi/operations/location_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List location areas",
+    "destino": "https://pokeapi.co/v2/openapi/operations/location_area_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get location area",
+    "destino": "https://pokeapi.co/v2/openapi/operations/location_area_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List pal park areas",
+    "destino": "https://pokeapi.co/v2/openapi/operations/pal_park_area_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get pal park area",
+    "destino": "https://pokeapi.co/v2/openapi/operations/pal_park_area_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List regions",
+    "destino": "https://pokeapi.co/v2/openapi/operations/region_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get region",
+    "destino": "https://pokeapi.co/v2/openapi/operations/region_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Overview",
+    "destino": "https://pokeapi.co/v2/openapi/operations/tags/machines/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List machines",
+    "destino": "https://pokeapi.co/v2/openapi/operations/machine_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get machine",
+    "destino": "https://pokeapi.co/v2/openapi/operations/machine_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Overview",
+    "destino": "https://pokeapi.co/v2/openapi/operations/tags/moves/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List moves",
+    "destino": "https://pokeapi.co/v2/openapi/operations/move_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get move",
+    "destino": "https://pokeapi.co/v2/openapi/operations/move_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List move meta ailments",
+    "destino": "https://pokeapi.co/v2/openapi/operations/move_ailment_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get move meta ailment",
+    "destino": "https://pokeapi.co/v2/openapi/operations/move_ailment_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List move battle styles",
+    "destino": "https://pokeapi.co/v2/openapi/operations/move_battle_style_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get move battle style",
+    "destino": "https://pokeapi.co/v2/openapi/operations/move_battle_style_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List move meta categories",
+    "destino": "https://pokeapi.co/v2/openapi/operations/move_category_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get move meta category",
+    "destino": "https://pokeapi.co/v2/openapi/operations/move_category_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List move learn methods",
+    "destino": "https://pokeapi.co/v2/openapi/operations/move_learn_method_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get move learn method",
+    "destino": "https://pokeapi.co/v2/openapi/operations/move_learn_method_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List move targets",
+    "destino": "https://pokeapi.co/v2/openapi/operations/move_target_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get move target",
+    "destino": "https://pokeapi.co/v2/openapi/operations/move_target_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Overview",
+    "destino": "https://pokeapi.co/v2/openapi/operations/tags/pokemon/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List abilities",
+    "destino": "https://pokeapi.co/v2/openapi/operations/ability_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get ability",
+    "destino": "https://pokeapi.co/v2/openapi/operations/ability_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List characteristics",
+    "destino": "https://pokeapi.co/v2/openapi/operations/characteristic_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get characteristic",
+    "destino": "https://pokeapi.co/v2/openapi/operations/characteristic_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List egg groups",
+    "destino": "https://pokeapi.co/v2/openapi/operations/egg_group_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get egg group",
+    "destino": "https://pokeapi.co/v2/openapi/operations/egg_group_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List genders",
+    "destino": "https://pokeapi.co/v2/openapi/operations/gender_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get gender",
+    "destino": "https://pokeapi.co/v2/openapi/operations/gender_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List growth rates",
+    "destino": "https://pokeapi.co/v2/openapi/operations/growth_rate_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get growth rate",
+    "destino": "https://pokeapi.co/v2/openapi/operations/growth_rate_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List move damage classes",
+    "destino": "https://pokeapi.co/v2/openapi/operations/move_damage_class_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get move damage class",
+    "destino": "https://pokeapi.co/v2/openapi/operations/move_damage_class_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List natures",
+    "destino": "https://pokeapi.co/v2/openapi/operations/nature_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get nature",
+    "destino": "https://pokeapi.co/v2/openapi/operations/nature_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List pokemon",
+    "destino": "https://pokeapi.co/v2/openapi/operations/pokemon_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get pokemon",
+    "destino": "https://pokeapi.co/v2/openapi/operations/pokemon_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List pokemon colors",
+    "destino": "https://pokeapi.co/v2/openapi/operations/pokemon_color_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get pokemon color",
+    "destino": "https://pokeapi.co/v2/openapi/operations/pokemon_color_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List pokemon forms",
+    "destino": "https://pokeapi.co/v2/openapi/operations/pokemon_form_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get pokemon form",
+    "destino": "https://pokeapi.co/v2/openapi/operations/pokemon_form_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List pokemom habitas",
+    "destino": "https://pokeapi.co/v2/openapi/operations/pokemon_habitat_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get pokemom habita",
+    "destino": "https://pokeapi.co/v2/openapi/operations/pokemon_habitat_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List pokemon shapes",
+    "destino": "https://pokeapi.co/v2/openapi/operations/pokemon_shape_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get pokemon shape",
+    "destino": "https://pokeapi.co/v2/openapi/operations/pokemon_shape_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List pokemon species",
+    "destino": "https://pokeapi.co/v2/openapi/operations/pokemon_species_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get pokemon species",
+    "destino": "https://pokeapi.co/v2/openapi/operations/pokemon_species_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List pokeathlon stats",
+    "destino": "https://pokeapi.co/v2/openapi/operations/pokeathlon_stat_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get pokeathlon stat",
+    "destino": "https://pokeapi.co/v2/openapi/operations/pokeathlon_stat_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List stats",
+    "destino": "https://pokeapi.co/v2/openapi/operations/stat_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get stat",
+    "destino": "https://pokeapi.co/v2/openapi/operations/stat_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List types",
+    "destino": "https://pokeapi.co/v2/openapi/operations/type_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get types",
+    "destino": "https://pokeapi.co/v2/openapi/operations/type_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get API metadata",
+    "destino": "https://pokeapi.co/v2/openapi/operations/meta_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "List languages",
+    "destino": "https://pokeapi.co/v2/openapi/operations/language_list/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Get language",
+    "destino": "https://pokeapi.co/v2/openapi/operations/language_retrieve/"
+},
+{
+    "tipo": "enlace",
+    "texto": "GraphQL",
+    "destino": "https://pokeapi.co/graphql/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Sprites",
+    "destino": "https://pokeapi.co/sprites/"
+},
+{
+    "tipo": "enlace",
+    "texto": "How-To Guides",
+    "destino": "https://pokeapi.co/how-tos/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Evolution Chains",
+    "destino": "https://pokeapi.co/how-tos/evolution-chains/"
+},
+{
+    "tipo": "enlace",
+    "texto": "pokedex-promise V2 Guide",
+    "destino": "https://pokeapi.co/how-tos/pokedex-promise-v2/"
+},
+{
+    "tipo": "enlace",
+    "texto": "GitHub",
+    "destino": "https://github.com/pokeapi/pokeapi"
+},
+{
+    "tipo": "enlace",
+    "texto": "Discord",
+    "destino": "https://discord.gg/BpjJcKK4TC"
+},
+{
+    "tipo": "enlace",
+    "texto": "Check out the docs!",
+    "destino": "https://pokeapi.co/v2/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Try it out!",
+    "destino": "https://pokeapi.co/#try-it-now"
+},
+{
+    "tipo": "enlace",
+    "texto": "pokemon/ditto",
+    "destino": "https://pokeapi.co/#try-it-now"
+},
+{
+    "tipo": "enlace",
+    "texto": "pokemon-species/aegislash",
+    "destino": "https://pokeapi.co/#try-it-now"
+},
+{
+    "tipo": "enlace",
+    "texto": "type/3",
+    "destino": "https://pokeapi.co/#try-it-now"
+},
+{
+    "tipo": "enlace",
+    "texto": "ability/battle-armor",
+    "destino": "https://pokeapi.co/#try-it-now"
+},
+{
+    "tipo": "enlace",
+    "texto": "pokemon?limit=100&offset=0",
+    "destino": "https://pokeapi.co/#try-it-now"
+},
+{
+    "tipo": "enlace",
+    "texto": "V2 documentation",
+    "destino": "https://pokeapi.co/v2/"
+},
+{
+    "tipo": "enlace",
+    "texto": "https://pokeapi.co/api/v2/pokemon/1",
+    "destino": "https://pokeapi.co/api/v2/pokemon/1"
+},
+{
+    "tipo": "enlace",
+    "texto": "documentation",
+    "destino": "https://pokeapi.co/v2/"
+},
+{
+    "tipo": "enlace",
+    "texto": "PokéAPI",
+    "destino": "https://pokeapi.co/"
+},
+{
+    "tipo": "enlace",
+    "texto": "About",
+    "destino": "https://pokeapi.co/about/"
+},
+{
+    "tipo": "enlace",
+    "texto": "API v2",
+    "destino": "https://pokeapi.co/v2/"
+},
+{
+    "tipo": "enlace",
+    "texto": "OpenAPI",
+    "destino": "https://pokeapi.co/v2/openapi/"
+},
+{
+    "tipo": "enlace",
+    "texto": "GraphQL",
+    "destino": "https://pokeapi.co/graphql/"
+},
+{
+    "tipo": "enlace",
+    "texto": "Source Code",
+    "destino": "https://github.com/PokeAPI/pokeapi"
+},
+{
+    "tipo": "enlace",
+    "texto": "Contributors",
+    "destino": "https://github.com/PokeAPI/pokeapi/graphs/contributors"
+},
+{
+    "tipo": "enlace",
+    "texto": "Discussions",
+    "destino": "https://github.com/PokeAPI/pokeapi/discussions"
+},
+{
+    "tipo": "enlace",
+    "texto": "Report Issues",
+    "destino": "https://github.com/PokeAPI/pokeapi/issues"
+},
+{
+    "tipo": "enlace",
+    "texto": "Sprites repository",
+    "destino": "https://github.com/PokeAPI/sprites"
+},
+{
+    "tipo": "enlace",
+    "texto": "Sprites browser",
+    "destino": "https://pokeapi.github.io/sprites/#/pokemon/1"
+},
+{
+    "tipo": "enlace",
+    "texto": "License",
+    "destino": "https://github.com/PokeAPI/pokeapi/blob/master/LICENSE.md"
+},
+{
+    "tipo": "enlace",
+    "texto": "PokéAPI contributors",
+    "destino": "https://github.com/PokeAPI/pokeapi/graphs/contributors"
+}
+]

@@ -1,0 +1,27 @@
+Proyecto del Día 1: Generador de Marcas para Taquería
+¡Bienvenido a tu primer reto práctico en Python! Hoy vas a construir una herramienta funcional desde cero aplicando los tres pilares fundamentales de la interacción con el usuario: la entrada de datos (input), la manipulación de texto (strings) y la salida en pantalla (print).
+
+
+El Escenario
+Tu mejor amigo está a punto de inaugurar su propio puesto de tacos. La receta es espectacular: tortillas recién hechas, carne perfectamente sazonada y salsas que conquistan a cualquiera. Sin embargo, tiene un bloqueo creativo y no logra encontrar un nombre original para su negocio. Para ayudarlo, vas a desarrollar un generador interactivo que combine conceptos clave en una marca memorable y llena de sabor.
+
+
+Requisitos Técnicos del Programa
+
+
+Bienvenida: Muestra un título o mensaje inicial atractivo utilizando secuencias de escape (como tabulaciones \t o saltos de línea \n).
+
+
+Captura de datos (input): Solicita al usuario dos palabras clave mediante preguntas creativas (por ejemplo: un adjetivo intenso, un personaje, un elemento de fuego o una expresión popular). Guarda cada respuesta en una variable.
+
+
+Manipulación de texto (strings): Combina ambas respuestas utilizando concatenación (+) o formateo de cadenas (f-strings) para construir el nombre de la taquería.
+
+
+Salida formateada (print): Imprime el resultado final cumpliendo con estas dos reglas obligatorias:
+
+
+El nombre completo de la taquería debe aparecer entre comillas dobles en la consola (usa caracteres de escape \" o combina comillas simples y dobles).
+
+
+El mensaje final debe distribuirse en al menos dos líneas utilizando el carácter de salto de línea (\n) dentro de una sola instrucción print().

@@ -1,0 +1,19 @@
+[
+    {
+        "id": 50,
+        "nombre": "diglett",
+        "tipos": [
+            "ground"
+        ],
+        "altura_m": 0.2,
+        "peso_kg": 0.8,
+        "estadisticas": {
+            "hp": 10,
+            "attack": 55,
+            "defense": 25,
+            "special-attack": 35,
+            "special-defense": 45,
+            "speed": 95
+        }
+    }
+]
